@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <rect width="400" height="400" fill="#f8fafc" rx="24"/>
+  <!-- Frameless Designer Switch Plate -->
+  <rect x="60" y="60" width="280" height="280" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="3"/>
+  
+  <!-- Dual Gang Rockers -->
+  <!-- Rocker 1 -->
+  <rect x="75" y="75" width="120" height="250" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+  <path d="M75 190 L195 190" stroke="#e2e8f0" stroke-width="2"/>
+  <!-- Fluorescent soft glow bar -->
+  <rect x="120" y="300" width="30" height="5" rx="2.5" fill="#22c55e"/>
+  <circle cx="135" cy="302" r="8" fill="#22c55e" opacity="0.25"/>
+  
+  <!-- Rocker 2 -->
+  <rect x="205" y="75" width="120" height="250" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+  <path d="M205 190 L325 190" stroke="#e2e8f0" stroke-width="2"/>
+  <rect x="250" y="300" width="30" height="5" rx="2.5" fill="#22c55e"/>
+  <circle cx="265" cy="302" r="8" fill="#22c55e" opacity="0.25"/>
+  
+  <!-- Sleek brand tag -->
+  <text x="200" y="370" font-size="12" fill="#0047ba" font-family="Arial" font-weight="bold" text-anchor="middle">AVATARON 16AX 250V~</text>
+</svg>

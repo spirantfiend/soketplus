@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <rect width="400" height="400" fill="#f8fafc" rx="24"/>
+  <!-- Contactor Body -->
+  <rect x="90" y="70" width="220" height="260" rx="14" fill="#1e293b" stroke="#334155" stroke-width="3"/>
+  <!-- Top Terminals (L1, L2, L3, NO) -->
+  <rect x="110" y="55" width="35" height="30" rx="4" fill="#64748b"/>
+  <rect x="160" y="55" width="35" height="30" rx="4" fill="#64748b"/>
+  <rect x="210" y="55" width="35" height="30" rx="4" fill="#64748b"/>
+  <rect x="260" y="55" width="30" height="30" rx="4" fill="#0047ba"/>
+  <!-- Terminal screws -->
+  <circle cx="127" cy="70" r="5" fill="#0f172a"/>
+  <circle cx="177" cy="70" r="5" fill="#0f172a"/>
+  <circle cx="227" cy="70" r="5" fill="#0f172a"/>
+  <circle cx="275" cy="70" r="5" fill="#0f172a"/>
+  
+  <!-- Center Plunger & Nameplate -->
+  <rect x="110" y="120" width="180" height="120" rx="8" fill="#0f172a" stroke="#475569"/>
+  <!-- Mechanical trip window -->
+  <rect x="175" y="135" width="50" height="30" rx="4" fill="#f35e17"/>
+  <text x="200" y="155" font-size="12" fill="#ffffff" font-family="Arial" font-weight="bold" text-anchor="middle">25A</text>
+  <text x="200" y="195" font-size="13" fill="#ffffff" font-family="Arial" font-weight="bold" text-anchor="middle">3RT2026</text>
+  <text x="200" y="215" font-size="10" fill="#94a3b8" font-family="Arial" text-anchor="middle">11kW / 400V AC-3</text>
+  
+  <!-- Bottom Terminals -->
+  <rect x="110" y="315" width="35" height="30" rx="4" fill="#64748b"/>
+  <rect x="160" y="315" width="35" height="30" rx="4" fill="#64748b"/>
+  <rect x="210" y="315" width="35" height="30" rx="4" fill="#64748b"/>
+  <rect x="260" y="315" width="30" height="30" rx="4" fill="#0047ba"/>
+  <circle cx="127" cy="330" r="5" fill="#0f172a"/>
+  <circle cx="177" cy="330" r="5" fill="#0f172a"/>
+  <circle cx="227" cy="330" r="5" fill="#0f172a"/>
+  <circle cx="275" cy="330" r="5" fill="#0f172a"/>
+</svg>

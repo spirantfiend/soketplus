@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <rect width="400" height="400" fill="#f8fafc" rx="24"/>
+  <!-- Cable Coil Graphic -->
+  <ellipse cx="200" cy="200" rx="150" ry="100" fill="none" stroke="#f35e17" stroke-width="32"/>
+  <ellipse cx="200" cy="190" rx="130" ry="85" fill="none" stroke="#ea580c" stroke-width="26"/>
+  <ellipse cx="200" cy="180" rx="110" ry="70" fill="none" stroke="#c2410c" stroke-width="20"/>
+  <!-- Packaging Core Wrap -->
+  <circle cx="200" cy="190" r="55" fill="#0f172a"/>
+  <circle cx="200" cy="190" r="45" fill="#1e293b" stroke="#f35e17" stroke-width="2"/>
+  <text x="200" y="185" font-size="13" fill="#ffffff" font-family="Arial" font-weight="bold" text-anchor="middle">2.5 mm²</text>
+  <text x="200" y="202" font-size="11" fill="#f35e17" font-family="Arial" font-weight="bold" text-anchor="middle">FR-LSH</text>
+  <text x="200" y="217" font-size="9" fill="#94a3b8" font-family="Arial" text-anchor="middle">90 METERS</text>
+  <!-- Copper Core Exposed Tip -->
+  <path d="M330 150 Q360 130 350 100" stroke="#f35e17" stroke-width="16" fill="none" stroke-linecap="round"/>
+  <path d="M350 100 L345 80" stroke="#d97706" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <circle cx="345" cy="80" r="6" fill="#f59e0b"/>
+</svg>

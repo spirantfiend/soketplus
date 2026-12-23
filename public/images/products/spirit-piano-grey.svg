@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <rect width="400" height="400" fill="#f8fafc" rx="24"/>
+  <!-- Bezel Frame Metallic Grey -->
+  <rect x="70" y="70" width="260" height="260" rx="18" fill="#334155" stroke="#1e293b" stroke-width="3"/>
+  <!-- Piano Rocker Grey -->
+  <rect x="100" y="100" width="200" height="200" rx="12" fill="#475569" stroke="#64748b" stroke-width="2"/>
+  <rect x="110" y="110" width="180" height="90" rx="8" fill="#334155"/>
+  <!-- Indicator Bar -->
+  <rect x="150" y="188" width="100" height="10" rx="5" fill="#f35e17"/>
+  <path d="M100 200 L300 200" stroke="#1e293b" stroke-width="3"/>
+  <rect x="110" y="210" width="180" height="80" rx="8" fill="#1e293b"/>
+  <text x="200" y="260" font-size="12" fill="#f8fafc" font-family="Arial" font-weight="bold" text-anchor="middle">SPIRIT GREY</text>
+  <text x="200" y="360" font-size="11" fill="#0047ba" font-family="Arial" font-weight="bold" text-anchor="middle">SOKET PLUS • 10AX 250V~</text>
+</svg>

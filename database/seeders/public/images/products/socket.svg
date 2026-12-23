@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="socketPlate" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="#f8fafc" rx="24"/>
+  <!-- Outer Bezel Frame -->
+  <rect x="60" y="60" width="280" height="280" rx="24" fill="url(#socketPlate)" stroke="#cbd5e1" stroke-width="4"/>
+  <rect x="75" y="75" width="250" height="250" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  
+  <!-- Left Side: Power Switch -->
+  <rect x="95" y="115" width="80" height="100" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+  <path d="M100 165 L170 165" stroke="#cbd5e1" stroke-width="2"/>
+  <!-- Neon Indicator -->
+  <circle cx="135" cy="135" r="5" fill="#f35e17"/>
+  <circle cx="135" cy="135" r="9" fill="#f35e17" opacity="0.3"/>
+  <text x="135" y="195" font-size="11" fill="#0047ba" font-family="Arial" font-weight="bold" text-anchor="middle">ON</text>
+
+  <!-- Right Side: Universal Socket Aperture -->
+  <rect x="195" y="105" width="115" height="120" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+  <!-- Earth Pin Hole (UK 3-pin) -->
+  <rect x="245" y="120" width="15" height="25" rx="3" fill="#334155"/>
+  <!-- Neutral & Live Pin Holes -->
+  <rect x="215" y="165" width="25" height="14" rx="3" fill="#334155"/>
+  <rect x="265" y="165" width="25" height="14" rx="3" fill="#334155"/>
+  <!-- Round Pin Center Hole (Euro/Universal) -->
+  <circle cx="227" cy="172" r="6" fill="#1e293b"/>
+  <circle cx="277" cy="172" r="6" fill="#1e293b"/>
+  
+  <!-- USB-C Fast Charger Module -->
+  <rect x="95" y="240" width="210" height="60" rx="10" fill="#0f172a"/>
+  <!-- USB-C Port -->
+  <rect x="140" y="258" width="30" height="12" rx="6" fill="#334155" stroke="#64748b"/>
+  <text x="140" y="287" font-size="9" fill="#38bdf8" font-family="Arial" font-weight="bold">Type-C PD</text>
+  <!-- USB-A Port -->
+  <rect x="220" y="256" width="35" height="15" rx="2" fill="#334155" stroke="#64748b"/>
+  <rect x="225" y="260" width="25" height="4" fill="#f35e17"/>
+  <text x="220" y="287" font-size="9" fill="#f35e17" font-family="Arial" font-weight="bold">QC 3.0</text>
+  
+  <!-- Brand logo mark -->
+  <text x="200" y="325" font-size="11" fill="#94a3b8" font-family="Arial" font-weight="bold" text-anchor="middle">SOKET PLUS 13A</text>
+</svg>
